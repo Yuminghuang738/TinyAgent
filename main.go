@@ -121,6 +121,7 @@ func main() {
 
 	default:
 		fmt.Println("usage: main <option>")
+		close(done)
 	}
 
 	<-done
